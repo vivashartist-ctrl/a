@@ -1,0 +1,13 @@
+vivash-portfolio/
+├── index.html
+├── logos.html
+├── social.html
+├── 3d.html
+├── marketing.html
+├── photography.html
+├── web.html
+├── css/
+│   └── style.css
+└── js/
+    ├── cursor.js
+    └── reveal.js
